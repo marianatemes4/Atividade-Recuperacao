@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deixe sua Mensagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="voltar-link">← Voltar para Início</a>
+        </nav>
+    </header>
+
+    <section class="container-form">
+        <h2>Mural de Recados</h2>
+        <p>Escreva algo para mim!</p>
+
+        <form id="form-recado">
+            <div class="input-group">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" name="usuario" placeholder="Ex: João Silva" required>
+            </div>
+
+            <div class="input-group">
+                <label for="categoria">Para quem?</label>
+                <select id="categoria" name="tipo">
+                    <option value="turma">Para a Mariana</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" rows="5" maxlength="200" placeholder="Máximo 200 caracteres..."></textarea>
+            </div>
+
+            <button type="submit" id="btn-enviar">Enviar Mensagem</button>
+        </form>
+        
+        <div id="status-envio"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
